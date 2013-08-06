@@ -14,12 +14,12 @@ Ex.:
 
 __Correto:__
 
-```js
+```javascript
 function init_events() { ... }
 ```
 
 __Errado:__
 
-```js
+```javascript
 function initEvents() { ... }
 ```
