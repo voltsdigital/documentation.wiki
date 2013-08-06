@@ -28,7 +28,7 @@ Tanto a linguagem de marcação (HTML) como a linguagem de servidor (PHP, por ex
 
 Ex.:
 
-```
+```php
 <?php if( $cont > 2 ) : ?>
     <div class="counter-<?php echo $cont ?>
 <?php endif ?>
