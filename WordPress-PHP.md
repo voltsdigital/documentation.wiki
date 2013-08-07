@@ -61,7 +61,7 @@ __Errado:__
 <p><?php echo $b ?></p>
 <?php } ?>
 ```
-```
+
 
 ## Internacionalização (i18n)
 
