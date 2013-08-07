@@ -61,4 +61,9 @@ __Errado:__
 <p><?php echo $b ?></p>
 <?php } ?>
 ```
+```
+
+## Internacionalização (i18n)
+
+Ao iniciar um site multi idiomas no WordPress, utilizar a versão em inglês do WP e fazer todas as strings em inglês. Depois traduzir para as línguas necessárias utilizando o plugin Codestyling Localization.
 
