@@ -38,6 +38,6 @@ A div com classe __post-entry__ é o texto do artigo __(itemprop="articleBody")_
 
 ---
 
-Com essas poucas informações a mais no HTML, ajudamos as SERPs do Google, Yahoo! e Microsoft que utilizam o schema.org a indexar mais facilmente nossos sites, oferecendo resultados mais ricos para o usuário que faz a busca.
+Com essas poucas informações a mais no HTML, ajudamos os robôs do Google, Yahoo! e Microsoft que utilizam o schema.org a indexar mais facilmente nossos sites, oferecendo resultados mais ricos para o usuário que faz a busca.
 
 Para ver a documentação completa do schema.org [clique aqui](http://schema.org).
