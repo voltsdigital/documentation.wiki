@@ -30,11 +30,11 @@ O __article__ foi marcado com __itemscope__ e __itemtype="http://schema.org/Blog
 
 dentro do escopo, marcamos as propriedades:
 
-__h1__ é o título (__itemprop="title"__), __time__ é a data de publicação (__itemprop="datePublished"__). Usando o atributo datetime no formato ISO, os robôs conseguem fazer a leitura da data corretamente.
+__h1__ é o título __(itemprop="title")__, __time__ é a data de publicação __(itemprop="datePublished")__. Usando o atributo datetime no formato ISO, os robôs conseguem fazer a leitura da data corretamente.
 
-A __img__ é a imagem referente ao post (__itemprop="image"__).
+A __img__ é a imagem referente ao post __(itemprop="image")__.
 
-A div com classe __post-entry__ é o texto do artigo (__itemprop="articleBody"__) e o primeiro parágrafo é o resumo/descrição do post (__itemprop="description"__).
+A div com classe __post-entry__ é o texto do artigo __(itemprop="articleBody")__ e o primeiro parágrafo é o resumo/descrição do post __(itemprop="description")__.
 
 ---
 
