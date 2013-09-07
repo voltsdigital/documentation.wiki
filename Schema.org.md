@@ -23,6 +23,8 @@ Para exemplificar, uma postagem de blog:
     <div class="post-entry" itemprop="articleBody">
       <p class="excerpt" itemprop="description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora, dolor, natus, sunt ab ex modi quisquam voluptates aliquam nostrum cumque adipisci iste! Praesentium, dolore, nihil commodi iusto autem non sequi?</p>
     </div>
+    
+    <a href="#" class="read-more" itemprop="link">Leia mais</a>
 </article>
 ```
 
@@ -35,6 +37,10 @@ __h1__ é o título __(itemprop="title")__, __time__ é a data de publicação _
 A __img__ é a imagem referente ao post __(itemprop="image")__.
 
 A div com classe __post-entry__ é o texto do artigo __(itemprop="articleBody")__ e o primeiro parágrafo é o resumo/descrição do post __(itemprop="description")__.
+
+E o link "Leia mais" no final com o link para o post __(itemprop="link")__.
+
+Todas os valores possíveis para __itemprop__ e __itemtype__ estão no site do schema.org.
 
 ---
 
