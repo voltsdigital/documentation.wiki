@@ -1,3 +1,8 @@
+## Tamanho Máximo
+
+No máximo, 100 linhas para um único arquivo HTML.
+
+
 ## Marcação
 
 A marcação deve respeitar os padrões do xHTML.
