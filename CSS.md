@@ -5,14 +5,19 @@ No máximo, **400** linhas para um único arquivo CSS (.less/.sass/.sty./.css)
 
 ## Referências
 
-[Arquiteturas CSS](https://speakerdeck.com/rafaelrinaldi/arquitetura-css)
-[BEM](https://en.bem.info/tutorials/quick-start-static/)
+* [Arquiteturas CSS](https://speakerdeck.com/rafaelrinaldi/arquitetura-css)
+
+* [BEM](https://en.bem.info/tutorials/quick-start-static/)
 
 # Metodologia
 
 ***BEM*** segmenta o CSS em Blocos, Elementos e Modificadores. 
 
-Os elementos pais são os blocos ( .form-contact ). Os elementos são os filhos desse bloco, como os campos do formulário e botões ( .form-contact__input, .form-contact__submit ) . Os modificadores são os trechos CSS responsáveis por mudar o comportamento ou por conter uma regra muito específica ( .form-contact__message--error, . form-contact__message--success) 
+Os elementos pais são os blocos ( .form-contact ). 
+
+Os elementos são os filhos desse bloco, como os campos do formulário e botões ( .form-contact__input, .form-contact__submit ). 
+
+Os modificadores são os trechos CSS responsáveis por mudar o comportamento ou por conter uma regra muito específica ( .form-contact__message--error, . form-contact__message--success) 
 
 
 ## Nomenclatura
@@ -24,9 +29,9 @@ Os blocos são escritos normalmente e no caso de nomes compostos como:
 
 São separados por um único hífen/traço (-).
 
-Os elementos devem ser nomeados com o nome do elemento pai + "__" ( dois underscores ) + nome do elemento.
+Os elementos devem ser nomeados com o **nome do elemento pai + "__" ( dois underscores ) + nome do elemento**.
 
-Os modificadores devem conter o nome completo do elemento  + "--" ( dois hífens ) + nome do estado/modificação.
+Os modificadores devem conter o **nome completo do elemento  + "--" ( dois hífens ) + nome do estado/modificação**.
 
 Ex.:
 
@@ -62,4 +67,18 @@ Ex.:
 .accordion__copy--open {
   display: block;
 }
+```
+
+## Considerações
+
+* Procure evitar repetir as mesmas estruturas, padronize em mixins, variáveis ou blocos genéricos
+* Tente desaclopar o máximo do seu CSS ao conteúdo. Ex: Ao invés de utilizar
+```css
+.images-of-teacher  {(....)}
+```
+
+procure tornar algo mais reutilizável como:
+
+```css
+.gallery {(....)}
 ```
