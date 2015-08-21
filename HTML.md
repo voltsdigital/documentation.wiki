@@ -5,7 +5,7 @@ No máximo, 100 linhas para um único arquivo HTML.
 
 ## Marcação
 
-A marcação deve respeitar os padrões do xHTML.
+A marcação deve respeitar os padrões do xHTML. A semântica do HTML 5 deve ser aplicada também
 
 ## Nomenclatura
 
