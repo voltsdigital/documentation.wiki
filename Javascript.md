@@ -6,6 +6,7 @@ O Javascript (quando utilizado em websites) nunca deve obstruir a navegação do
 
 Utilizar formato padrão de JS orientado a objetos [[link(?)]]().
 
+Utilizar os controllers dentro de um escopo : **[IIFE](http://tutsmais.com.br/blog/javascript-2/o-que-e-iife-no-javascript/)**
 ## Nomenclatura
 
 Nomes de funções e variáveis sempre em minúsculas e separadas com underline (_) sempre que necessário.
