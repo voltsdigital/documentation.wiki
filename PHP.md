@@ -1,3 +1,7 @@
+##Tamanho Máximo
+
+No máximo, 400 linhas para um único arquivo PHP/PHTML.
+
 ## Padrões de codificação
 
 Para WP : Seguir os padrões propostos pelo WordPress [aqui](http://codex.wordpress.org/pt-br:Padroes_de_Codificacao_do_WordPress).
