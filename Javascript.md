@@ -27,6 +27,8 @@ function initEvents() { ... }
 
 ## Desempenho
 
-Evitar excessivos binds a elementos do topo do DOM, se possível, deixá-los o mais próximo possível do elemento alvo.
+Evitar excessivos binds a elementos do topo do DOM, se possível, deixá-los o mais próximo possível do elemento alvo
+
 _[Fonte 1](http://stackoverflow.com/questions/12251266/does-performance-suffer-if-i-attach-onclick-events-to-body)_
+
 _[Fonte 2](http://www.sitepoint.com/jquery-body-on-document-on/)_
