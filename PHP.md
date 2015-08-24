@@ -1,6 +1,6 @@
 ## Padrões de codificação
 
-Seguir os padrões propostos pelo WordPress [aqui](http://codex.wordpress.org/pt-br:Padroes_de_Codificacao_do_WordPress).
+Para WP : Seguir os padrões propostos pelo WordPress [aqui](http://codex.wordpress.org/pt-br:Padroes_de_Codificacao_do_WordPress).
 
 ## Nomenclatura
 
