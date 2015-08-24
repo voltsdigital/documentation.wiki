@@ -24,3 +24,8 @@ __Errado:__
 ```javascript
 function initEvents() { ... }
 ```
+
+## Desempenho
+
+Evitar excessivos binds a elementos do topo do DOM, se possível, deixá-los o mais próximo possível do elemento alvo.
+_[Fonte](http://stackoverflow.com/questions/12251266/does-performance-suffer-if-i-attach-onclick-events-to-body)_
