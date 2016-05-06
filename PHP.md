@@ -8,41 +8,46 @@ Para WP : Seguir os padrões propostos pelo WordPress [aqui](http://codex.wordpr
 
 ## Nomenclatura
 
-Funções e variáveis devem ser sempre minúsculas e separadas com underline (_) quando necessário.
+Funções e variáveis devem utilizar o CamelCase e ser altamente descritiva 
 
 Ex:
-
-__Correto:__
-
-```php
-function my_function() { ... }
-```
 
 __Errado:__
 
 ```php
-function myFunction() { ... }
+function get_images( $color ) { ... }
+```
 
-function myfunction() { ... }
+__Certo:__
+
+```php
+function getAllImagesFromColorGallery( $color) { ... }
+
+function getImagesFromGallery() { ... }
 ```
 
 Classes devem ter as iniciais maiúsculas e devem ser separadas com underline(_) quando necessário.
 
 Ex: 
 
-__Correto:__
-
-```php
-class WP_Query { ... }
-```
-
 __Errado:__
 
 ```php
-class wp_query { ... }
-
-class wpQuery { ... }
+class Controller_Common { ... }
 ```
+
+__Certo:__
+
+```php
+class CTRShipping{ ... }
+
+class ControllerShipping { ... }
+```
+
+## Métodos 
+
+Os métodos devem ser curtos e objetivos, se mantendo em aproximadamente 20 linhas.
+http://d.pr/i/1gbV9
 
 ## Indentação
 
